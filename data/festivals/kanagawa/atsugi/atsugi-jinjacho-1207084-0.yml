@@ -30,6 +30,17 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 日付は神社庁が公開している例祭日「4月第1土曜日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-04-03
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.kanagawa-jinja.or.jp/shrine/1207084-000/
+    source_name: 神奈川県神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は神奈川県神社庁が公開している例祭日「4月第1土曜日」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown
 photos:
   - url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/%E4%B8%89%E8%B0%B7%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_%E3%81%94%E6%9C%AC%E6%AE%BF.jpg/1280px-%E4%B8%89%E8%B0%B7%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_%E3%81%94%E6%9C%AC%E6%AE%BF.jpg

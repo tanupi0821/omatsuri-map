@@ -10,6 +10,7 @@ import { join } from 'node:path';
 import { parseAllDocuments, stringify } from 'yaml';
 import { ROOT } from './_lib.mjs';
 import { loadAreaList } from '../lib/areas.mjs';
+import { cityOfWard } from './_slug.mjs';
 
 const FILE = join(ROOT, 'data', 'areas', 'nationwide.yml');
 
@@ -40,6 +41,17 @@ export function writeNationwideAreas(generated) {
     if (!current.has(g.pref)) current.set(g.pref, new Map());
     const m = current.get(g.pref);
     for (const c of g.cities) {
+      /**
+       * **政令市の区を「市」として登録しない。**
+       *
+       * `_slug.mjs` の `assign()` は区を市に寄せて市の slug を返すので、
+       * そのまま登録すると「大阪市都島区 → osaka-shi」という、市と同じ slug を
+       * 持つ市の項目ができる。すると取り込みが `area.city` に「大阪市都島区」と
+       * 書き、同じディレクトリに「大阪市」と「大阪市都島区」が同居して
+       * 「別の市が同じ URL」になる（実際に京橋経済新聞の 1 件で起きた）。
+       * 区は `city: 大阪市` + `ward: 都島区` で持つのが正しい持ち方。
+       */
+      if (cityOfWard(c.name)) continue;
       if (m.has(c.name)) continue; // 既に振った slug は変えない
       m.set(c.name, c.slug);
       added++;

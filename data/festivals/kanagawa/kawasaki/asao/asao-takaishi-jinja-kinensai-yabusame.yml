@@ -32,4 +32,15 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 流鏑馬の伝統が受け継がれている。日付は神社庁の祭事日から導いたもの
+  - year: 2027
+    dates:
+      - 2027-01-15
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.kanagawa-jinja.or.jp/shrine/1201085-000/
+    source_name: 神奈川県神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は神奈川県神社庁が公開している例祭日「1月15日」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown

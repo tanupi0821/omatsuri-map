@@ -1,0 +1,32 @@
+id: yokosuka-goguynet-45170
+name: 食も、体験も、盆踊りも！月見台で、ぜんぶBON APPÉTIT！
+kind: 盆踊り
+scale: 町内会
+area:
+  pref: 神奈川県
+  city: 横須賀市
+  ward: null
+venue:
+  name: 月見台住宅*
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 公式ホームページ
+    url: https://tsukimidai.com/bonbon/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-24
+      - 2026-10-25
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://yokosuka.goguynet.jp/2026/10/19/bonbon-tsukimidai/
+    source_name: 号外NET 横須賀市・三浦市
+    source_type: media
+    checked_at: 2026-09-03

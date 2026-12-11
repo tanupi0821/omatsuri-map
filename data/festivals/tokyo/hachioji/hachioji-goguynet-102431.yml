@@ -1,0 +1,30 @@
+id: hachioji-goguynet-102431
+name: 森の縁日
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 八王子市
+  ward: null
+venue:
+  name: 高尾の森自然学校
+  address: 八王子市川町705-1
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-21
+      - 2026-11-22
+    start_time: 09:30
+    end_time: 15:00
+    status: confirmed
+    source_url: https://hachioji.goguynet.jp/2026/11/15/7-11-2/
+    source_name: 号外NET 八王子市
+    source_type: media
+    checked_at: 2026-09-03

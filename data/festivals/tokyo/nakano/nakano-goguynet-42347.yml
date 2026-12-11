@@ -1,0 +1,30 @@
+id: nakano-goguynet-42347
+name: なかの東北絆まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 中野区
+  ward: null
+venue:
+  name: 中野区内
+  address: 中野区中野4-11-19
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-24
+      - 2026-10-25
+    start_time: 10:00
+    end_time: 20:00
+    status: confirmed
+    source_url: https://nakano.goguynet.jp/2026/10/21/nakano-tohoku-kizuna-matsuri/
+    source_name: 号外NET 中野区
+    source_type: media
+    checked_at: 2026-09-03

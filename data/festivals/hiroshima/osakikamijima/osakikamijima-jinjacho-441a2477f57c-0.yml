@@ -31,3 +31,14 @@ occurrences:
     source_type: official
     checked_at: 2026-09-03
     note: 日付は神社庁が公開している例祭日「4月29日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-04-29
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.hiroshima-jinjacho.jp/hirosima_jinja/?search_area=32
+    source_name: 広島県神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は広島県神社庁が公開している例祭日「4月29日」から導いたもので、2027年の日程として発表されたものではない

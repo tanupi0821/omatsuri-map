@@ -8,14 +8,16 @@ area:
   ward: null
 venue:
   name: 赤胴車のある広場／メルカードむこがわ三角広場の2ヶ所で開催
-  address: null
+  address: 西宮市高須町2丁目1
   lat: null
   lng: null
 organizer: null
 stalls: yes
 tags: []
 description: null
-links: []
+links:
+  - title: 西宮つーしん
+    url: https://nishi2.jp/343219/
 occurrences:
   - year: 2026
     dates:

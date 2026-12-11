@@ -1,0 +1,29 @@
+id: tsukubamirai-goguynet-5167
+name: 第1回みらい平 秋祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 茨城県
+  city: つくばみらい市
+  ward: null
+venue:
+  name: つくばみらい市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-22
+    start_time: 12:00
+    end_time: 18:30
+    status: confirmed
+    source_url: https://toride-moriya-tsukubamirai.goguynet.jp/2026/11/20/mirai-akimatsuri/
+    source_name: 号外NET 取手市・守谷市・つくばみらい市
+    source_type: media
+    checked_at: 2026-09-03

@@ -19,7 +19,19 @@ description: null
 links:
   - title: 公式サイト
     url: https://www.ryukyu-kaiensai.com/
+  - title: 号外NET 浦添市・宜野湾市
+    url: https://urasoe-ginowan.goguynet.jp/2026/12/02/ryukyu-kaiensai-2027/
 occurrences:
+  - year: 2027
+    dates:
+      - 2027-04-17
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://urasoe-ginowan.goguynet.jp/2026/12/02/ryukyu-kaiensai-2027/
+    source_name: 号外NET 浦添市・宜野湾市
+    source_type: media
+    checked_at: 2026-09-03
   - year: 2026
     dates:
       - 2026-04-11

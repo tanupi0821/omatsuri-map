@@ -1,0 +1,29 @@
+id: chiba-011-goguynet-57237
+name: いちはら高滝花火大会
+kind: 花火
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 市原市
+  ward: null
+venue:
+  name: 高滝湖畔（加茂橋周辺）
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2027
+    dates:
+      - 2027-03-27
+    start_time: 19:00
+    end_time: 20:00
+    status: confirmed
+    source_url: https://ichihara.goguynet.jp/2026/12/09/takataki-hanabi-postpone/
+    source_name: 号外NET 市原市
+    source_type: media
+    checked_at: 2026-09-03

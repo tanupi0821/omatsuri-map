@@ -1,0 +1,31 @@
+id: osaka-309-goguynet-81041
+name: こども文化のまつり選抜チーム
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 大阪市淀川区
+  ward: null
+venue:
+  name: 大阪市立淀川区民センター
+  address: 大阪市淀川区野中南2丁目
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 『淀川区生涯学習フェスティバル2026』(淀川区ホームページ
+    url: https://www.city.osaka.lg.jp/yodogawa/page/0000559111.html
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-06
+    start_time: 12:30
+    end_time: 15:30
+    status: confirmed
+    source_url: https://yodogawaku.goguynet.jp/2026/11/29/yodogawakusyougaigakusyuufestival2026/
+    source_name: 号外NET 大阪市淀川区・西淀川区
+    source_type: media
+    checked_at: 2026-09-03

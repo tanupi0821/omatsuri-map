@@ -15,7 +15,9 @@ organizer: null
 stalls: unknown
 tags: []
 description: null
-links: []
+links:
+  - title: 号外NET 太田市
+    url: https://ota.goguynet.jp/2026/10/19/tousuibashi-1031/
 occurrences:
   - year: 2026
     dates:

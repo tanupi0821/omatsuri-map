@@ -31,6 +31,17 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 日付は神社庁が公開している例祭日「10月15日に近い日曜日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-10-17
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.saitama-jinjacho.or.jp/shrine/9416/
+    source_name: 埼玉県神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は埼玉県神社庁が公開している例祭日「10月15日に近い日曜日」から導いたもので、2027年の日程として発表されたものではない
 photos:
   - url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%E7%94%B2%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_%E7%A7%8B%E7%A5%AD%E3%82%8A_%E5%AE%B5%E5%AE%AE_%E9%BB%92%E7%94%B0%E5%B1%8B%E5%8F%B0%282023%E5%B9%B4%29.jpg/1280px-%E7%94%B2%E5%85%AB%E5%B9%A1%E7%A5%9E%E7%A4%BE_%E7%A7%8B%E7%A5%AD%E3%82%8A_%E5%AE%B5%E5%AE%AE_%E9%BB%92%E7%94%B0%E5%B1%8B%E5%8F%B0%282023%E5%B9%B4%29.jpg
     width: 1000

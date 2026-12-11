@@ -31,6 +31,18 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 日付は神社庁が公開している例祭日「4月第3日曜日／10月第3日曜日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-04-18
+      - 2027-10-17
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.saitama-jinjacho.or.jp/shrine/9049/
+    source_name: 埼玉県神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は埼玉県神社庁が公開している例祭日「4月第3日曜日／10月第3日曜日」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown
 photos:
   - url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Kaketsuka_Kibune-jinja_2021-07_ac_%281%29.jpg/1280px-Kaketsuka_Kibune-jinja_2021-07_ac_%281%29.jpg

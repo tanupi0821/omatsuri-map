@@ -1,0 +1,29 @@
+id: okayama-goguynet-113632
+name: あつまれ冬の健康祭り！
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 岡山県
+  city: 岡山市
+  ward: null
+venue:
+  name: 岡山市南区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-05
+    start_time: 10:00
+    end_time: 14:00
+    status: confirmed
+    source_url: https://okayamanakaku-minamiku-higashiku.goguynet.jp/2026/11/19/locoste/
+    source_name: 号外NET 岡山市
+    source_type: media
+    checked_at: 2026-09-03

@@ -1,0 +1,29 @@
+id: hodogaya-goguynet-38376
+name: ニャトワン ハロウィンまつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 神奈川県
+  city: 横浜市
+  ward: 保土ケ谷区
+venue:
+  name: 坂本町内会館（横浜市保土ケ谷区坂本町140・蔵王高根神社）
+  address: 横浜市保土ケ谷区坂本町140
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: 11:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://yokohamahodogaya.goguynet.jp/2026/10/17/halloween-8/
+    source_name: 号外NET 横浜市保土ケ谷区
+    source_type: media
+    checked_at: 2026-09-03

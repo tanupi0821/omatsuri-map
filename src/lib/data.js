@@ -87,14 +87,39 @@ export function loadAreas() {
   return out;
 }
 
-/** その祭りの最新の開催回（年が一番大きいもの） */
+/** ビルドした日。静的サイトなので、次に出すまでこの日が「きょう」になる */
+const TODAY = new Date().toISOString().slice(0, 10);
+
+/**
+ * 見出しに出す開催回。**これから開催されるもののうち、いちばん近いもの。**
+ *
+ * 以前は「年がいちばん大きいもの」を返していた。例祭日のルールから
+ * 翌年（2027年）の開催回を 9,262 件に足したとたん、**今週ひらかれる
+ * 12月の祭りでも 1 年先の日付が見出しに出る**ようになった。
+ * このサイトは「次にいつあるか」を見に来る場所なので、それでは逆。
+ *
+ * 先の予定が無い（終わった祭り）ときだけ、いちばん新しい年を返す。
+ */
 export function latestOccurrence(f) {
-  return [...(f.occurrences ?? [])].sort((a, b) => b.year - a.year)[0] ?? null;
+  const occ = f.occurrences ?? [];
+  if (!occ.length) return null;
+  let best = null;
+  let bestDate = null;
+  for (const o of occ) {
+    const next = (o.dates ?? []).map(String).filter((d) => d >= TODAY).sort()[0];
+    if (next && (bestDate === null || next < bestDate)) {
+      best = o;
+      bestDate = next;
+    }
+  }
+  return best ?? [...occ].sort((a, b) => (b.year ?? 0) - (a.year ?? 0))[0];
 }
 
 export function firstDate(f) {
   const o = latestOccurrence(f);
-  return o?.dates?.[0] ?? null;
+  if (!o?.dates?.length) return null;
+  // 一覧は開催日の近い順に並ぶ。過ぎた日ではなく、次にある日で並べる
+  return o.dates.map(String).filter((d) => d >= TODAY).sort()[0] ?? o.dates[0];
 }
 
 /** 「7月17日(金)・18日(土)」のような表示文字列 */

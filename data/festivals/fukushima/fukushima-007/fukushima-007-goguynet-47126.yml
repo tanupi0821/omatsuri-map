@@ -1,0 +1,30 @@
+id: fukushima-007-goguynet-47126
+name: 縁日よるまつり2026冬
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 福島県
+  city: いわき市
+  ward: null
+venue:
+  name: いわき市内
+  address: いわき市平沼ノ内代ノ下104
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-28
+      - 2026-11-29
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://iwaki.goguynet.jp/2026/11/17/ennichiyorumatsuri-2/
+    source_name: 号外NET いわき市
+    source_type: media
+    checked_at: 2026-09-03

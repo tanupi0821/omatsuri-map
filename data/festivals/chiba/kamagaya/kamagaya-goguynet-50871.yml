@@ -1,0 +1,29 @@
+id: kamagaya-goguynet-50871
+name: わんこと笑顔の秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 鎌ケ谷市
+  ward: null
+venue:
+  name: 初富保険病院
+  address: 鎌ケ谷市初富114
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://kamagaya-shiroi-inzai.goguynet.jp/2026/10/28/kamagayadogfes2026oct/
+    source_name: 号外NET 鎌ケ谷市・白井市・印西市
+    source_type: media
+    checked_at: 2026-09-03

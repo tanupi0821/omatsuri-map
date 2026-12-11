@@ -1,0 +1,31 @@
+id: koshigaya-goguynet-51832
+name: ＆花火大会
+kind: 花火
+scale: 町内会
+area:
+  pref: 埼玉県
+  city: 越谷市
+  ward: null
+venue:
+  name: 越谷市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links:
+  - title: 公式サイト
+    url: https://www.sep1996.co.jp/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-13
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://koshigaya.goguynet.jp/2026/12/09/post-51832/
+    source_name: 号外NET 越谷市
+    source_type: media
+    checked_at: 2026-09-03

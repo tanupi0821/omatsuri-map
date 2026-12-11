@@ -32,4 +32,15 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 本殿祭儀、こども神輿、演芸会、浦安の舞奉納。日付は公式の「スポーツの日」という記載から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-10-11
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://kotohirajinja.com/ritual
+    source_name: 武州柿生 琴平神社 公式
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は武州柿生 琴平神社 公式が公開している例祭日「スポーツの日（10月第2月曜日）」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown

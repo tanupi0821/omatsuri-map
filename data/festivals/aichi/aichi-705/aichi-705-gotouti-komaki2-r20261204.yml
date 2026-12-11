@@ -1,0 +1,29 @@
+id: aichi-705-gotouti-komaki2-r20261204
+name: あきば大祭
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 愛知県
+  city: 小牧市
+  ward: null
+venue:
+  name: 小牧市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-05
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://komaki2.jp/matome/event-20261204.html
+    source_name: 小牧つーしん
+    source_type: media
+    checked_at: 2026-09-03

@@ -32,6 +32,17 @@ occurrences:
     source_type: official
     checked_at: 2026-09-03
     note: 京都三大祭の一つ。毎年10月22日固定開催（雨天の場合は順延）。時代行列は京都御所・建礼門前を12時に出発。有料観覧席あり（詳細は京都市観光協会）
+  - year: 2027
+    dates:
+      - 2027-10-22
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.heianjingu.or.jp/ritual/jidaimatsuri/
+    source_name: 平安神宮
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は平安神宮が公開している例祭日「10月22日（雨天順延）」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown
 paid_seats: yes
 paid_seats_note: 有料観覧席あり。販売・詳細は京都市観光協会に確認

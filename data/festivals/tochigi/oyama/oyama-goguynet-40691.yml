@@ -1,0 +1,33 @@
+id: oyama-goguynet-40691
+name: 第53回白鷗祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 栃木県
+  city: 小山市
+  ward: null
+venue:
+  name: 小山市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 白鷗祭公式サイト
+    url: https://www.hakuohfes53.com/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-30
+      - 2026-10-31
+      - 2026-11-01
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://oyama-shimotsuke.goguynet.jp/2026/10/20/hakuohfes/
+    source_name: 号外NET 小山市・下野市
+    source_type: media
+    checked_at: 2026-09-03

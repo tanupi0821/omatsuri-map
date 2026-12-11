@@ -1,0 +1,33 @@
+id: fukuoka-515-goguynet-44075
+name: くきのうみ花火の祭典
+kind: 花火
+scale: 町内会
+area:
+  pref: 福岡県
+  city: 北九州市戸畑区
+  ward: null
+venue:
+  name: 案内図
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 号外NET 北九州市小倉北区・門司区・戸畑区
+    url: https://kitakyushukokura-moji.goguynet.jp/2026/10/16/kukinoumihanabinosaiten2026-no2/
+  - title: 公式サイト
+    url: https://www.city.kitakyushu.lg.jp/wakamatsu/file_0033.html
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-24
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://kitakyushukokura-moji.goguynet.jp/2026/10/15/kukinoumihanabinosaiten2026-no1/
+    source_name: 号外NET 北九州市小倉北区・門司区・戸畑区
+    source_type: media
+    checked_at: 2026-09-03

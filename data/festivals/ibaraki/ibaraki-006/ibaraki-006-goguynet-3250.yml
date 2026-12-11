@@ -1,0 +1,30 @@
+id: ibaraki-006-goguynet-3250
+name: 第27回古河よかんべまつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 茨城県
+  city: 古河市
+  ward: null
+venue:
+  name: 古河市内
+  address: 古河市鴻巣3991-1
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-07
+      - 2026-11-08
+    start_time: 09:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://ibarakikoga-yuki.goguynet.jp/2026/11/05/yokanbe-koga/
+    source_name: 号外NET 古河市・結城市
+    source_type: media
+    checked_at: 2026-09-03

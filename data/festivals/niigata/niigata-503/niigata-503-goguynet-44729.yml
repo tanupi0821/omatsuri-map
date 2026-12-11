@@ -1,0 +1,31 @@
+id: niigata-503-goguynet-44729
+name: 縁日（射的、型ぬき）
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 新潟県
+  city: 新潟市中央区
+  ward: null
+venue:
+  name: 新潟市中央区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links:
+  - title: 新潟市中央区のホームページ
+    url: https://www.city.niigata.lg.jp/event/shi/event_chuo/yuuhiwalk.html
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+    start_time: 12:30
+    end_time: 16:30
+    status: confirmed
+    source_url: https://niigatakita-higashi.goguynet.jp/2026/10/12/yuuhiulo-ku02026/
+    source_name: 号外NET 新潟市
+    source_type: media
+    checked_at: 2026-09-03

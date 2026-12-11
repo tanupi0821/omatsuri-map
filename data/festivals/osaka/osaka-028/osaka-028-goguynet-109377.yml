@@ -1,0 +1,30 @@
+id: osaka-028-goguynet-109377
+name: The 千里祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 豊中市
+  ward: null
+venue:
+  name: 豊中市内
+  address: 豊中市新千里東町1丁目2-2
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-14
+      - 2026-11-15
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://toyonaka.goguynet.jp/2026/11/12/thesenrifestibal/
+    source_name: 号外NET 豊中市
+    source_type: media
+    checked_at: 2026-09-03

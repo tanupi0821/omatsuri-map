@@ -1,0 +1,29 @@
+id: osaka-shi-goguynet-100708
+name: 松山神社秋祭（祭礼・御神神楽奉納）
+kind: 例大祭
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 大阪市
+  ward: null
+venue:
+  name: 大阪市東淀川区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://higashiyodogawaku.goguynet.jp/2026/10/25/post-100708/
+    source_name: 号外NET 大阪市東淀川区
+    source_type: media
+    checked_at: 2026-09-03

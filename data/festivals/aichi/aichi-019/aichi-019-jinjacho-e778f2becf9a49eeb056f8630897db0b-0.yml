@@ -33,3 +33,15 @@ occurrences:
     source_type: official
     checked_at: 2026-09-03
     note: 日付は神社庁が公開している例祭日「2月10・11日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-02-10
+      - 2027-02-11
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.aichi-jinjacho.or.jp/search_detail.html?id=e778f2be-cf9a-49ee-b056-f8630897db0b
+    source_name: 愛知県神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は愛知県神社庁が公開している例祭日「2月10・11日」から導いたもので、2027年の日程として発表されたものではない

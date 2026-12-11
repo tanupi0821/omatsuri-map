@@ -954,6 +954,8 @@ cities:
     slug: kyoto-008
   - name: 長岡京市
     slug: kyoto-013
+  - name: 向日市
+    slug: kyoto-014
 ---
 pref: 三重県
 cities:
@@ -1320,6 +1322,10 @@ cities:
     slug: okinawa-701
   - name: 石垣市
     slug: okinawa-702
+  - name: 沖縄市
+    slug: okinawa-016
+  - name: うるま市
+    slug: okinawa-017
 ---
 pref: 大阪府
 cities:
@@ -1425,6 +1431,10 @@ cities:
     slug: osaka-006
   - name: 藤井寺市
     slug: osaka-800
+  - name: 柏原市
+    slug: osaka-024
+  - name: 大正区
+    slug: osaka-049
 ---
 pref: 佐賀県
 cities:

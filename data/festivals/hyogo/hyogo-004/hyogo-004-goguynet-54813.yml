@@ -15,7 +15,9 @@ organizer: null
 stalls: yes
 tags: []
 description: null
-links: []
+links:
+  - title: 号外NET 西宮市・芦屋市
+    url: https://nishinomiya.goguynet.jp/2026/10/18/hub-maru_261018/
 occurrences:
   - year: 2026
     dates:

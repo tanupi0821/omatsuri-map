@@ -1,0 +1,29 @@
+id: tokyo-008-goguynet-38898
+name: 星と森と絵本の家秋まつり2026
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 三鷹市
+  ward: null
+venue:
+  name: 三鷹市星と森と絵本の家
+  address: 三鷹市大沢2丁目21-3
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-24
+    start_time: 10:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://mitaka.goguynet.jp/2026/10/21/hoshi-mori-ehon-aki-matsuri/
+    source_name: 号外NET 三鷹市
+    source_type: media
+    checked_at: 2026-09-03

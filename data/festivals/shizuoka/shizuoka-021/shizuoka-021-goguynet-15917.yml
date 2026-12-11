@@ -1,0 +1,29 @@
+id: shizuoka-021-goguynet-15917
+name: 新門池まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 静岡県
+  city: 沼津市
+  ward: null
+venue:
+  name: 沼津市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-28
+    start_time: 10:00
+    end_time: 15:00
+    status: confirmed
+    source_url: https://numazu.goguynet.jp/2026/11/07/nsmarche-2611/
+    source_name: 号外NET 沼津市
+    source_type: media
+    checked_at: 2026-09-03

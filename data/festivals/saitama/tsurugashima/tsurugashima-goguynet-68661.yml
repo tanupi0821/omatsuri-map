@@ -1,0 +1,29 @@
+id: tsurugashima-goguynet-68661
+name: 秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 埼玉県
+  city: 鶴ヶ島市
+  ward: null
+venue:
+  name: 鶴ヶ島市内
+  address: 鶴ヶ島市若葉2丁目10-14
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: 10:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://sakado-tsurugashima.goguynet.jp/2026/10/19/hearthall-wakaba-akimatsuri2026/
+    source_name: 号外NET 坂戸市・鶴ヶ島市
+    source_type: media
+    checked_at: 2026-09-03

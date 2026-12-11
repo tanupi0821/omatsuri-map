@@ -1,0 +1,33 @@
+id: fukuoka-512-goguynet-80844
+name: 区】台風30号の影響で徳力神宮 秋祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 福岡県
+  city: 北九州市小倉南区
+  ward: null
+venue:
+  name: 北九州市小倉南区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 公式Instagram
+    url: https://www.instagram.com/tokuriki_jingu/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-23
+      - 2026-10-26
+      - 2026-10-25
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://kitakyushukokuraminami.goguynet.jp/2026/10/24/tokurikijingu-akimaturi2026-enki/
+    source_name: 号外NET 北九州市小倉南区
+    source_type: media
+    checked_at: 2026-09-03

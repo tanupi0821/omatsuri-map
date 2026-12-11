@@ -1,0 +1,29 @@
+id: shinagawa-goguynet-127683
+name: 第7回 和文化フェスタ
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 品川区
+  ward: null
+venue:
+  name: 品川区内
+  address: 品川区荏原4-5-28
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-20
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://shinagawa.goguynet.jp/2026/11/26/wabunka-festa-ebara/
+    source_name: 号外NET 品川区
+    source_type: media
+    checked_at: 2026-09-03

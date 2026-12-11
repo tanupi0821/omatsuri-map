@@ -1,0 +1,29 @@
+id: kobe-goguynet-132705
+name: 秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 兵庫県
+  city: 神戸市
+  ward: null
+venue:
+  name: 六甲学童保育所どんぐりクラブ
+  address: 神戸市灘区篠原中町1丁目1-4
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-21
+    start_time: 10:30
+    end_time: 14:30
+    status: confirmed
+    source_url: https://kobehigashinada.goguynet.jp/2026/11/19/donguri-2/
+    source_name: 号外NET 神戸市灘区・東灘区
+    source_type: media
+    checked_at: 2026-09-03

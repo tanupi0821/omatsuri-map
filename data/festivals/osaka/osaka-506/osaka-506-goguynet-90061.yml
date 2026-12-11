@@ -1,0 +1,29 @@
+id: osaka-506-goguynet-90061
+name: 真田まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 大阪市天王寺区
+  ward: null
+venue:
+  name: 大阪市天王寺区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: 10:00
+    end_time: 15:00
+    status: confirmed
+    source_url: https://tennoji-ku.goguynet.jp/2026/10/22/sankou/
+    source_name: 号外NET 大阪市天王寺区・阿倍野区
+    source_type: media
+    checked_at: 2026-09-03

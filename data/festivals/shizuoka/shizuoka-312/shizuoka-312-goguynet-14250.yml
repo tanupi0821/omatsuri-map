@@ -1,0 +1,31 @@
+id: shizuoka-312-goguynet-14250
+name: 第74回 安倍川花火大会
+kind: 花火
+scale: 町内会
+area:
+  pref: 静岡県
+  city: 静岡市葵区
+  ward: null
+venue:
+  name: 安倍川河川敷（静岡市葵区）
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2027
+    dates:
+      - 2027-07-24
+    start_time: 19:30
+    end_time: 21:00
+    status: confirmed
+    source_url: https://aoi.goguynet.jp/2026/11/21/post-14250/
+    source_name: 号外NET 静岡市葵区
+    source_type: media
+    checked_at: 2026-09-03
+paid_seats: no
+paid_seats_note: 2026年は有料観覧席を設けない（出典の「有料席」欄が「なし」）

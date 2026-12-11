@@ -1,0 +1,29 @@
+id: choshi-gotouti-choshi-keizai-biz-r135
+name: 黒潮よさこい祭り
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 千葉県
+  city: 銚子市
+  ward: null
+venue:
+  name: 銚子市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-22
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://choshi.keizai.biz/headline/135/
+    source_name: 銚子経済新聞
+    source_type: media
+    checked_at: 2026-09-03

@@ -1,0 +1,30 @@
+id: itabashi-goguynet-54129
+name: 第49回板橋農業まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 板橋区
+  ward: null
+venue:
+  name: 赤塚体育館通り周辺
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-14
+      - 2026-11-15
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://itabashi.goguynet.jp/2026/11/03/itabashi-nougyou-festival/
+    source_name: 号外NET 板橋区
+    source_type: media
+    checked_at: 2026-09-03

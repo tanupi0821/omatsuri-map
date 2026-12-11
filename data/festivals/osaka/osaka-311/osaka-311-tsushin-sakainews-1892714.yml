@@ -1,0 +1,30 @@
+id: osaka-311-tsushin-sakainews-1892714
+name: 食祭 DANCE JAM feat. 日本の食まつり Osaka 2026
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 大阪府
+  city: 堺市堺区
+  ward: null
+venue:
+  name: 堺市堺区内
+  address: 堺市堺区中瓦町2丁1-15
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-28
+      - 2026-11-29
+    start_time: 11:00
+    end_time: 17:00
+    status: confirmed
+    source_url: https://sakai-news.jp/event/20261117-pr_a078_dancejam
+    source_name: さかにゅー
+    source_type: media
+    checked_at: 2026-09-03

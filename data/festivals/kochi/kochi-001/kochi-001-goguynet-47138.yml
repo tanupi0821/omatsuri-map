@@ -1,0 +1,31 @@
+id: kochi-001-goguynet-47138
+name: 土曜夜市
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 高知県
+  city: 高知市
+  ward: null
+venue:
+  name: 夏は複数の商店街
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links:
+  - title: 協同組合帯屋町筋の公式サイト
+    url: https://obiyamachisuji.com/2026/10/08/195/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+    start_time: 17:00
+    end_time: 19:30
+    status: confirmed
+    source_url: https://kochi.goguynet.jp/2026/10/31/event_doyou-yoihi202610/
+    source_name: 号外NET 高知市
+    source_type: media
+    checked_at: 2026-09-03

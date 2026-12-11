@@ -1,0 +1,30 @@
+id: fukuoka-016-goguynet-59220
+name: 巨峰ワイナリーのヌーヴォ祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 福岡県
+  city: 久留米市
+  ward: null
+venue:
+  name: 巨峰ワイナリー
+  address: 久留米市田主丸町益生田246-1
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-21
+      - 2026-11-22
+    start_time: 10:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://kurume.goguynet.jp/2026/11/21/kyohouwinery-nouveaufestival/
+    source_name: 号外NET 久留米市(筑後北部)
+    source_type: media
+    checked_at: 2026-09-03

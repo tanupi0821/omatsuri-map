@@ -12,10 +12,12 @@ venue:
   lat: null
   lng: null
 organizer: null
-stalls: unknown
+stalls: yes
 tags: []
 description: null
-links: []
+links:
+  - title: 号外NET 長岡京市（向日市・大山崎町）
+    url: https://nagaokakyo.goguynet.jp/2026/10/28/oyamazaki-yamafes-2026/
 occurrences:
   - year: 2026
     dates:

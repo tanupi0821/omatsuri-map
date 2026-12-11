@@ -1,0 +1,29 @@
+id: shiga-005-goguynet-108180
+name: くさつ華あかりフェスタ
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 滋賀県
+  city: 草津市
+  ward: null
+venue:
+  name: 草津川跡地公園
+  address: 草津市大路2丁目4-11
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-07
+    start_time: 18:00
+    end_time: 21:00
+    status: confirmed
+    source_url: https://kusatsuritto.goguynet.jp/2026/11/04/hanaakari3kai/
+    source_name: 号外NET 草津市・栗東市
+    source_type: media
+    checked_at: 2026-09-03

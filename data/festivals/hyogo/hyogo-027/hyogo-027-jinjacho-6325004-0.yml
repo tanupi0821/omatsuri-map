@@ -42,3 +42,24 @@ occurrences:
     source_type: official
     checked_at: 2026-09-03
     note: 日付は神社庁が公開している例祭日「4月10日~20日の日曜日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-04-10
+      - 2027-04-11
+      - 2027-04-12
+      - 2027-04-13
+      - 2027-04-14
+      - 2027-04-15
+      - 2027-04-16
+      - 2027-04-17
+      - 2027-04-18
+      - 2027-04-19
+      - 2027-04-20
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: https://www.hyogo-jinjacho.com/data/6325004.html
+    source_name: 兵庫県神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は兵庫県神社庁が公開している例祭日「4月10日~20日の日曜日」から導いたもので、2027年の日程として発表されたものではない

@@ -1,0 +1,29 @@
+id: hyogo-011-goguynet-46405
+name: 阪神ターフフェスタ2026
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 兵庫県
+  city: 宝塚市
+  ward: null
+venue:
+  name: キッズガーデン内イベントステージ
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-21
+    start_time: 09:30
+    end_time: 16:30
+    status: confirmed
+    source_url: https://takarazuka.goguynet.jp/2026/11/20/fest2026_m/
+    source_name: 号外NET 宝塚市・川西市
+    source_type: media
+    checked_at: 2026-09-03

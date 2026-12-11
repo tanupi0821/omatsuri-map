@@ -1,0 +1,29 @@
+id: hokkaido-085-goguynet-57467
+name: ぎりぎり秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 北海道
+  city: 本別町
+  ward: null
+venue:
+  name: 本別町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://obihiro.goguynet.jp/2026/10/29/stella_honbetsu_halloween_event2026/
+    source_name: 号外NET 帯広市
+    source_type: media
+    checked_at: 2026-09-03

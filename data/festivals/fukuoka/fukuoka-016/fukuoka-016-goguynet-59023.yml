@@ -1,0 +1,29 @@
+id: fukuoka-016-goguynet-59023
+name: 第25回ポレポレ祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 福岡県
+  city: 久留米市
+  ward: null
+venue:
+  name: 出会いの場ポレポレ
+  address: 久留米市安武町468-2
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-01
+    start_time: 09:45
+    end_time: 15:00
+    status: confirmed
+    source_url: https://kurume.goguynet.jp/2026/10/26/25th-polepolefestival/
+    source_name: 号外NET 久留米市(筑後北部)
+    source_type: media
+    checked_at: 2026-09-03

@@ -21,6 +21,17 @@ tags:
 description: null
 links: []
 occurrences:
+  - year: 2027
+    dates:
+      - 2027-10-15
+    start_time: 09:00
+    end_time: 18:30
+    status: estimated
+    source_url: https://kt-hub.com/51127/maginujinja-2025/
+    source_name: 来たHUB（2025年開催の記録）
+    source_type: media
+    checked_at: 2026-12-11
+    note: 日付は来たHUB（2025年開催の記録）が公開している例祭日「10月15日」から導いたもので、2027年の日程として発表されたものではない
   - year: 2026
     dates:
       - 2026-10-15

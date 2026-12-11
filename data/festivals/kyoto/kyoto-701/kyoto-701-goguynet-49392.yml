@@ -1,0 +1,30 @@
+id: kyoto-701-goguynet-49392
+name: やましろ 秋の味覚 屋台フェス feat. 日本の食まつり2026
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 京都府
+  city: 宇治市
+  ward: null
+venue:
+  name: ※プレスリリースより
+  address: 宇治市 山城総合運動公園
+  lat: null
+  lng: null
+organizer: 日本の食まつり実行委員会
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-28
+      - 2026-11-29
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://uji-joyo.goguynet.jp/2026/11/26/yamashiro-yatai-fes/
+    source_name: 号外NET 宇治市・城陽市
+    source_type: media
+    checked_at: 2026-09-03

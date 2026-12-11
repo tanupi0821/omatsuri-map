@@ -1,0 +1,29 @@
+id: osaka-shi-gotouti-kyobashi-keizai-biz-r2166
+name: 冬まつり
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 大阪府
+  city: 大阪市
+  ward: 都島区
+venue:
+  name: 大阪市都島区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-13
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://kyobashi.keizai.biz/headline/2166/
+    source_name: 京橋経済新聞
+    source_type: media
+    checked_at: 2026-09-03

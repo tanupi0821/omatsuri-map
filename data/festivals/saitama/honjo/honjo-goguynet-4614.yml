@@ -1,0 +1,33 @@
+id: honjo-goguynet-4614
+name: 本庄まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 埼玉県
+  city: 本庄市
+  ward: null
+venue:
+  name: 本庄市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: ホームページ
+    url: https://www.honjo-kanko.jp/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-02
+      - 2026-11-03
+      - 2026-10-15
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://fukaya-honjo.goguynet.jp/2026/10/27/matsuri-6/
+    source_name: 号外NET 深谷市・本庄市
+    source_type: media
+    checked_at: 2026-09-03

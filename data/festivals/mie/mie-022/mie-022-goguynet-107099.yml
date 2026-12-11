@@ -1,0 +1,29 @@
+id: mie-022-goguynet-107099
+name: ハッピー祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 三重県
+  city: いなべ市
+  ward: null
+venue:
+  name: いなべ市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-01
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://kuwana-inabe.goguynet.jp/2026/10/29/onedaianhappyrecreation/
+    source_name: 号外NET 桑名市・いなべ市
+    source_type: media
+    checked_at: 2026-09-03

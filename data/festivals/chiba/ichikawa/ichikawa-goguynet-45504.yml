@@ -1,0 +1,29 @@
+id: ichikawa-goguynet-45504
+name: サンロード秋祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 市川市
+  ward: null
+venue:
+  name: JR本八幡駅南口の商店街
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://ichikawa.goguynet.jp/2026/10/21/gotouchigourmet/
+    source_name: 号外NET 市川市
+    source_type: media
+    checked_at: 2026-09-03

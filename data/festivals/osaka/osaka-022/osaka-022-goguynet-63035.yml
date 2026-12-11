@@ -1,0 +1,31 @@
+id: osaka-022-goguynet-63035
+name: 南千里丘秋祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 摂津市
+  ward: null
+venue:
+  name: 摂津市立コミュニティプラザ
+  address: null
+  lat: null
+  lng: null
+organizer: 一般財団法人
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 摂津市立コミュニティプラザ公式サイト
+    url: https://settsu-cp.com/?p=1456
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: 11:00
+    end_time: 14:30
+    status: confirmed
+    source_url: https://settsu.goguynet.jp/2026/10/13/minamisenrioka-akimatsuri/
+    source_name: 号外NET 摂津・千里丘・南茨木
+    source_type: media
+    checked_at: 2026-09-03

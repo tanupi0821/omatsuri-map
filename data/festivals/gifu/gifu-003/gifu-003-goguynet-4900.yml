@@ -1,0 +1,31 @@
+id: gifu-003-goguynet-4900
+name: 第22回ひがしみの農業祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 岐阜県
+  city: 中津川市
+  ward: null
+venue:
+  name: 東美濃ふれあいセンター
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 公式Instagram
+    url: https://www.instagram.com/ja_higashimino/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-08
+    start_time: 09:00
+    end_time: 14:00
+    status: confirmed
+    source_url: https://tajimi.goguynet.jp/2026/11/08/nogyosaja/
+    source_name: 号外NET 多治見市（東濃地域）
+    source_type: media
+    checked_at: 2026-09-03

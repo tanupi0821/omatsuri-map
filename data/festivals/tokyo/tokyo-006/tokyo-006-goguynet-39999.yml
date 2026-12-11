@@ -1,0 +1,30 @@
+id: tokyo-006-goguynet-39999
+name: やってみたいが、祭りになる。
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 小平市
+  ward: null
+venue:
+  name: 小平市内
+  address: 小平市花小金井南町2-8-4
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+      - 2026-11-01
+    start_time: 10:00
+    end_time: 17:00
+    status: confirmed
+    source_url: https://kodaira.goguynet.jp/2026/10/25/hisyousai/
+    source_name: 号外NET 小平市
+    source_type: media
+    checked_at: 2026-09-03

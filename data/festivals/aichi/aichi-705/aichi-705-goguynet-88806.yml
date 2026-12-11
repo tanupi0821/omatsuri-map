@@ -1,0 +1,30 @@
+id: aichi-705-goguynet-88806
+name: 大にこにこ祭り ニコサイ
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 愛知県
+  city: 小牧市
+  ward: null
+venue:
+  name: 小牧市内
+  address: 小牧市光ヶ丘6丁目43番地
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-05
+      - 2026-12-06
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://komaki-inuyama.goguynet.jp/2026/11/30/nikosai-tokadai/
+    source_name: 号外NET 小牧市・犬山市
+    source_type: media
+    checked_at: 2026-09-03

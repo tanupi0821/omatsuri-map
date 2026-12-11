@@ -1,0 +1,29 @@
+id: saitama-goguynet-57476
+name: 緑区区民まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 埼玉県
+  city: さいたま市
+  ward: null
+venue:
+  name: 埼玉スタジアム2〇〇2
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://saitamaurawa-midori.goguynet.jp/2026/10/18/lightdance-2026-saisuta/
+    source_name: 号外NET さいたま市浦和区・緑区
+    source_type: media
+    checked_at: 2026-09-03

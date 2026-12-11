@@ -1,0 +1,31 @@
+id: kanagawa-326-goguynet-65723
+name: 縁JOY 秋祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 神奈川県
+  city: 相模原市中央区
+  ward: null
+venue:
+  name: 相模原市中央区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links:
+  - title: 公式サイト
+    url: https://fukushimura.or.jp/blog/%e7%b8%81joy%e3%80%80%e7%a7%8b%e7%a5%ad%e3%82%8a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%88%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%ef%bc%89/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-17
+    start_time: 11:00
+    end_time: 15:00
+    status: confirmed
+    source_url: https://sagamiharachuoku.goguynet.jp/2026/10/14/akimatsuri/
+    source_name: 号外NET 相模原市中央区
+    source_type: media
+    checked_at: 2026-09-03

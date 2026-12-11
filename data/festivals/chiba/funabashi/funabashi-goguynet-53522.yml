@@ -1,0 +1,29 @@
+id: funabashi-goguynet-53522
+name: ひがふなフェスタ
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 船橋市
+  ward: null
+venue:
+  name: 船橋市内
+  address: 船橋市東船橋2丁目10
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-06
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://funabashi.goguynet.jp/2026/11/16/post-53522/
+    source_name: 号外NET 船橋市
+    source_type: media
+    checked_at: 2026-09-03

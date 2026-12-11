@@ -1,0 +1,30 @@
+id: ota-gunma-goguynet-63146
+name: 太田スポレク祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 群馬県
+  city: 太田市
+  ward: null
+venue:
+  name: 太田市内
+  address: 太田市飯塚町1059-1
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-24
+      - 2026-10-25
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://ota.goguynet.jp/2026/10/21/suporeku-parking/
+    source_name: 号外NET 太田市
+    source_type: media
+    checked_at: 2026-09-03

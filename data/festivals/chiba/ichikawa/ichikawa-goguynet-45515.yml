@@ -1,0 +1,29 @@
+id: ichikawa-goguynet-45515
+name: 例祭秋祭り
+kind: 例大祭
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 市川市
+  ward: null
+venue:
+  name: 市川市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://ichikawa.goguynet.jp/2026/10/22/shinmeisyareisai/
+    source_name: 号外NET 市川市
+    source_type: media
+    checked_at: 2026-09-03

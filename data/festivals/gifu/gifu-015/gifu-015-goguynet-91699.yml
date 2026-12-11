@@ -1,0 +1,30 @@
+id: gifu-015-goguynet-91699
+name: 岐阜公園 秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 岐阜県
+  city: 岐阜市
+  ward: null
+venue:
+  name: …岐阜公園・岐阜城楽市（岐阜市大宮町1丁目地内）
+  address: 岐阜市大宮町1丁目
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-14
+      - 2026-11-15
+    start_time: 10:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://gifu.goguynet.jp/2026/10/25/gifukoen-akimatsuri/
+    source_name: 号外NET 岐阜市（岐阜地域）
+    source_type: media
+    checked_at: 2026-09-03

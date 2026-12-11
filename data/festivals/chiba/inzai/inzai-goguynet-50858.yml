@@ -1,0 +1,29 @@
+id: inzai-goguynet-50858
+name: 第20回 いには野まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 印西市
+  ward: null
+venue:
+  name: 萩原公園（印西市若萩4-1）
+  address: 印西市若萩4-1
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: 09:15
+    end_time: 15:00
+    status: confirmed
+    source_url: https://kamagaya-shiroi-inzai.goguynet.jp/2026/10/24/iniwanomatsuri2026/
+    source_name: 号外NET 鎌ケ谷市・白井市・印西市
+    source_type: media
+    checked_at: 2026-09-03

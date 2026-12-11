@@ -33,4 +33,17 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 日付は神社庁が公開している例祭日「5月16日／10月19日・20日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-05-16
+      - 2027-10-19
+      - 2027-10-20
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: http://www.tokyo-jinjacho.or.jp/chuou/5251
+    source_name: 東京都神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は東京都神社庁が公開している例祭日「5月16日／10月19日・20日」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown

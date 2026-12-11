@@ -1,0 +1,29 @@
+id: tottori-002-goguynet-27476
+name: yogotoマルシェ【冬祭り】
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 鳥取県
+  city: 鳥取市
+  ward: null
+venue:
+  name: 鳥取市内
+  address: 鳥取市国府町麻生178-11
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-05
+    start_time: 10:00
+    end_time: 15:00
+    status: confirmed
+    source_url: https://tottori.goguynet.jp/2026/11/23/totto-winery-marche/
+    source_name: 号外NET 鳥取市
+    source_type: media
+    checked_at: 2026-09-03

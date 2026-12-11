@@ -1,0 +1,29 @@
+id: okinawa-017-goguynet-57894
+name: どりらぼ祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 沖縄県
+  city: うるま市
+  ward: null
+venue:
+  name: ゆらてくコモンズ4
+  address: うるま市仲嶺187
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-15
+    start_time: 11:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://okinawa-uruma.goguynet.jp/2026/11/12/dorilabo-marche/
+    source_name: 号外NET 沖縄市・うるま市
+    source_type: media
+    checked_at: 2026-09-03

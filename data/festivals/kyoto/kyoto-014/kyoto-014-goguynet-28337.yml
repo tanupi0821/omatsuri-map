@@ -1,0 +1,29 @@
+id: kyoto-014-goguynet-28337
+name: 秋空のむこうフェスタ2026
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 京都府
+  city: 向日市
+  ward: null
+venue:
+  name: 向日市内
+  address: 向日市寺戸町瓜生22番地の1
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-07
+    start_time: 10:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://nagaokakyo.goguynet.jp/2026/11/03/akizora-muko-festa-2026/
+    source_name: 号外NET 長岡京市（向日市・大山崎町）
+    source_type: media
+    checked_at: 2026-09-03

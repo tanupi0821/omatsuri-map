@@ -1,0 +1,29 @@
+id: shiga-005-tsushin-shigamamma-172146
+name: 秋の収穫祭
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 滋賀県
+  city: 草津市
+  ward: null
+venue:
+  name: 草津市内
+  address: 草津市下物町1436番地
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-15
+    start_time: 09:00
+    end_time: 15:00
+    status: confirmed
+    source_url: https://news.p-mom.net/2026/11/09/%e3%80%9011-15%e3%80%91%e9%87%8e%e8%8f%9c%e3%81%af100%e5%86%86%ef%bc%81%e6%96%b0%e7%b1%b3%e3%82%82%e7%89%b9%e5%88%a5%e4%be%a1%e6%a0%bc%ef%bc%81%ef%bc%81%e3%81%8a%e5%ad%90%e3%81%95%e3%81%be%e5%90%91/
+    source_name: シガマンマ
+    source_type: media
+    checked_at: 2026-09-03

@@ -1,0 +1,30 @@
+id: miyazaki-004-goguynet-19766
+name: 宮崎納涼花火大会
+kind: 納涼祭
+scale: 町内会
+area:
+  pref: 宮崎県
+  city: 宮崎市
+  ward: null
+venue:
+  name: 宮崎市役所下河川敷広場（大淀川市民緑地）及び橘公園の一部
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-05
+      - 2026-12-06
+    start_time: 16:00
+    end_time: 20:00
+    status: confirmed
+    source_url: https://miyazaki.goguynet.jp/2026/11/23/oyodogawa-riverside-fes/
+    source_name: 号外NET 宮崎市
+    source_type: media
+    checked_at: 2026-09-03

@@ -1,0 +1,29 @@
+id: asaka-goguynet-74388
+name: 第14回 朝霞の森 秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 埼玉県
+  city: 朝霞市
+  ward: null
+venue:
+  name: 朝霞市内
+  address: 朝霞市膝折2-34
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-14
+    start_time: 13:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://asaka-wako.goguynet.jp/2026/11/09/post-74388/
+    source_name: 号外NET 朝霞市・和光市
+    source_type: media
+    checked_at: 2026-09-03

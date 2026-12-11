@@ -1,0 +1,29 @@
+id: shiga-005-goguynet-108184
+name: ニワタス秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 滋賀県
+  city: 草津市
+  ward: null
+venue:
+  name: niwa+（ニワタス）
+  address: 草津市渋川1丁目1-60
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: 15:00
+    end_time: 20:00
+    status: confirmed
+    source_url: https://kusatsuritto.goguynet.jp/2026/10/23/niwatasuakimatsuri-2/
+    source_name: 号外NET 草津市・栗東市
+    source_type: media
+    checked_at: 2026-09-03

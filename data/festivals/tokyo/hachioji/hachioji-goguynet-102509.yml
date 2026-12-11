@@ -1,0 +1,32 @@
+id: hachioji-goguynet-102509
+name: 第47回八王子いちょう祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 八王子市
+  ward: null
+venue:
+  name: 八王子市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links:
+  - title: 八王子いちょう祭り公式HP
+    url: https://www.ichou-festa.org/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-21
+      - 2026-11-22
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://hachioji.goguynet.jp/2026/11/13/ichou-matsuri/
+    source_name: 号外NET 八王子市
+    source_type: media
+    checked_at: 2026-09-03

@@ -1,0 +1,35 @@
+id: gifu-010-goguynet-4727
+name: 多治見市制記念花火大会
+kind: 花火
+scale: 町内会
+area:
+  pref: 岐阜県
+  city: 多治見市
+  ward: null
+venue:
+  name: 陶都大橋～国長橋周辺
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 公式ホームページ
+    url: https://www.city.tajimi.lg.jp/kanko_bunka_sports/kankyo/1006653/1010615.html
+  - title: 公式Instagram
+    url: https://www.instagram.com/tajimihanabi/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: 18:30
+    end_time: 19:15
+    status: confirmed
+    source_url: https://tajimi.goguynet.jp/2026/10/15/tajimihanabi/
+    source_name: 号外NET 多治見市（東濃地域）
+    source_type: media
+    checked_at: 2026-09-03
+paid_seats: no
+paid_seats_note: 2026年は有料観覧席を設けない（出典の「有料席」欄が「なし」）

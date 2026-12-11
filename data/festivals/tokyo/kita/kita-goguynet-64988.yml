@@ -1,0 +1,29 @@
+id: kita-goguynet-64988
+name: 手作り縁日
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 北区
+  ward: null
+venue:
+  name: 北区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2024
+    dates:
+      - 2024-08-23
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://tokyokita.goguynet.jp/2026/08/22/tabatahachiman20260822/
+    source_name: 号外NET 北区
+    source_type: media
+    checked_at: 2026-09-03

@@ -1,0 +1,29 @@
+id: osaka-916-goguynet-152139
+name: 牡蠣と旨ねた秋祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 大阪市住吉区
+  ward: null
+venue:
+  name: 大阪市住吉区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-01
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://sumiyoshi-higashisumiyoshi.goguynet.jp/2026/10/15/hamazushi-1000-2400/
+    source_name: 号外NET 大阪市住吉区・東住吉区
+    source_type: media
+    checked_at: 2026-09-03

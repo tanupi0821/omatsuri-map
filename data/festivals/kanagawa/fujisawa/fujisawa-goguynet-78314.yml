@@ -1,0 +1,29 @@
+id: fujisawa-goguynet-78314
+name: 発酵・発光・発幸と御神酒のまつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 神奈川県
+  city: 藤沢市
+  ward: null
+venue:
+  name: 白旗神社境内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-17
+    start_time: 10:00
+    end_time: 19:00
+    status: confirmed
+    source_url: https://fujisawa.goguynet.jp/2026/10/16/doburockfes2026/
+    source_name: 号外NET 藤沢市
+    source_type: media
+    checked_at: 2026-09-03

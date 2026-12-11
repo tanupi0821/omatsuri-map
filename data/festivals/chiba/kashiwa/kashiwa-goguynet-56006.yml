@@ -1,0 +1,29 @@
+id: kashiwa-goguynet-56006
+name: BDSバイクセンサー秋の祭典
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 柏市
+  ward: null
+venue:
+  name: BDS柏の杜会場
+  address: 柏市金山770
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-14
+    start_time: 09:30
+    end_time: 15:30
+    status: confirmed
+    source_url: https://kashiwa.goguynet.jp/2026/11/07/bdsbikesensorakinosaiten6th/
+    source_name: 号外NET 柏市
+    source_type: media
+    checked_at: 2026-09-03

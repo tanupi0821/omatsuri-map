@@ -1,0 +1,31 @@
+id: hyogo-010-goguynet-46424
+name: 東谷市民秋まつり（収穫祭・文化まつり）
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 兵庫県
+  city: 川西市
+  ward: null
+venue:
+  name: 東谷小学校体育館
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links:
+  - title: ●東谷市民秋まつり（収穫祭・文化まつり） (川西市ホームペー
+    url: https://www.city.kawanishi.hyogo.jp/kurashi/shimin/koumin/higasidani_ko/1009408.html
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-28
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://takarazuka.goguynet.jp/2026/11/26/post-46424/
+    source_name: 号外NET 宝塚市・川西市
+    source_type: media
+    checked_at: 2026-09-03

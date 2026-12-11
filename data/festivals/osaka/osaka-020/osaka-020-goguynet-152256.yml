@@ -1,0 +1,29 @@
+id: osaka-020-goguynet-152256
+name: MBSラジオ秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 大阪市東住吉区
+  ward: null
+venue:
+  name: 大阪市東住吉区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-03
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://sumiyoshi-higashisumiyoshi.goguynet.jp/2026/10/29/mbsradio-autumnfestival-2026/
+    source_name: 号外NET 大阪市住吉区・東住吉区
+    source_type: media
+    checked_at: 2026-09-03

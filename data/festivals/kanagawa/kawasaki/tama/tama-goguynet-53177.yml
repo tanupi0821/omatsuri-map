@@ -1,0 +1,31 @@
+id: tama-goguynet-53177
+name: 第24回かわさきこどもまつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 神奈川県
+  city: 川崎市
+  ward: 多摩区
+venue:
+  name: 川崎市立下布田小学校
+  address: null
+  lat: null
+  lng: null
+organizer: かわさきこどもまつり実行委員会
+stalls: yes
+tags: []
+description: null
+links:
+  - title: 中野島学童ホールHP
+    url: https://r.goope.jp/nakanos-gakudo/info/6948601
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: 11:00
+    end_time: 15:00
+    status: confirmed
+    source_url: https://kawasakitama.goguynet.jp/2026/10/18/24kodomomatsuri/
+    source_name: 号外NET 川崎市多摩区
+    source_type: media
+    checked_at: 2026-09-03

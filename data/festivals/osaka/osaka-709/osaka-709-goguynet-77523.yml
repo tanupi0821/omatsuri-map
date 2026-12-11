@@ -1,0 +1,30 @@
+id: osaka-709-goguynet-77523
+name: 縁日催事
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 堺市北区
+  ward: null
+venue:
+  name: 1階
+  address: 堺市北区 イオンモール堺北花田
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-26
+      - 2026-12-31
+    start_time: 10:00
+    end_time: 18:00
+    status: confirmed
+    source_url: https://sakaikita-higashi-mihara.goguynet.jp/2026/12/08/aeon-ennichi/
+    source_name: 号外NET 堺市北区・東区・美原区
+    source_type: media
+    checked_at: 2026-09-03

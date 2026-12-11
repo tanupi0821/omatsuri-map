@@ -1,0 +1,29 @@
+id: fukuoka-307-goguynet-33890
+name: 第22回ひびきの祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 福岡県
+  city: 北九州市若松区
+  ward: null
+venue:
+  name: …北九州学術研究都市
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-15
+    start_time: 10:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://kitakyushuyahatanishi.goguynet.jp/2026/10/27/hibikinosai/
+    source_name: 号外NET 北九州市八幡西区・八幡東区・若松区
+    source_type: media
+    checked_at: 2026-09-03

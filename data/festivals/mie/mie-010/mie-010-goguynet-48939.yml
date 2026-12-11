@@ -1,0 +1,33 @@
+id: mie-010-goguynet-48939
+name: 日本一遅い夏祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 三重県
+  city: 津市
+  ward: null
+venue:
+  name: 津市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 公式サイト
+    url: https://chuseigreenpark.jp/
+  - title: 公式Instagram
+    url: https://www.instagram.com/howa.park/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-06
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://tsu.goguynet.jp/2026/12/08/howapark-christmas/
+    source_name: 号外NET 津市
+    source_type: media
+    checked_at: 2026-09-03

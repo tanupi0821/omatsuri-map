@@ -1,0 +1,30 @@
+id: shinagawa-goguynet-127601
+name: 鹿嶋神社 大祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 品川区
+  ward: null
+venue:
+  name: 鹿嶋神社（品川区大井6-18-36）
+  address: 品川区大井6-18-36
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-17
+      - 2026-10-18
+    start_time: 11:00
+    end_time: 21:00
+    status: confirmed
+    source_url: https://shinagawa.goguynet.jp/2026/10/16/post-127601/
+    source_name: 号外NET 品川区
+    source_type: media
+    checked_at: 2026-09-03

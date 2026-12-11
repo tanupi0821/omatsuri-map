@@ -1,0 +1,29 @@
+id: toda-goguynet-45444
+name: 上戸田氷川神社 秋祭り・秋季例大祭
+kind: 例大祭
+scale: 町内会
+area:
+  pref: 埼玉県
+  city: 戸田市
+  ward: null
+venue:
+  name: 戸田市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-28
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://toda-warabi.goguynet.jp/2026/11/01/kunimitsu/
+    source_name: 号外NET 戸田市・蕨市
+    source_type: media
+    checked_at: 2026-09-03

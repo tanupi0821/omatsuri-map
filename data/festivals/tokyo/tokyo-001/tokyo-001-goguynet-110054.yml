@@ -1,0 +1,33 @@
+id: tokyo-001-goguynet-110054
+name: きよせ市民まつり2026
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 清瀬市
+  ward: null
+venue:
+  name: レイアウト・出店一覧・プログラムはこちら（清瀬市ホームページより）
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links:
+  - title: きよせ市民まつり2026の詳細はこちら（清瀬市ホームページ
+    url: https://www.city.kiyose.lg.jp/bunkasportskankou/shiminkyoudou/1009418/1016431.html
+  - title: きよせ市民まつり2026の会場レイアウト・出店一覧・プログラ
+    url: https://www.city.kiyose.lg.jp/bunkasportskankou/shiminkyoudou/1009418/1016756.html
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: 10:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://higashikurume-kiyose.goguynet.jp/2026/10/17/202610kiyosesiminmaturi/
+    source_name: 号外NET 東久留米市・清瀬市
+    source_type: media
+    checked_at: 2026-09-03

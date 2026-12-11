@@ -1,0 +1,31 @@
+id: hyogo-032-goguynet-104772
+name: いたみ花火大会
+kind: 花火
+scale: 町内会
+area:
+  pref: 兵庫県
+  city: 伊丹市
+  ward: null
+venue:
+  name: 伊丹市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://itami.goguynet.jp/2026/10/25/hotbeer/
+    source_name: 号外NET 伊丹市
+    source_type: media
+    checked_at: 2026-09-03
+paid_seats: yes
+paid_seats_note: 2026年は有料観覧席あり（机・椅子席(ペア席)1万8000円、イス席5000円、シート席(6人まで)30000円。カメラ席8000円、自由エリア3000円。8月3日(月)よりチケットぴあにて先着発売。詳細は公式サイトを参照）

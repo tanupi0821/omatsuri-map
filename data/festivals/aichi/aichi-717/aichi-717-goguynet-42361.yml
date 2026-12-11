@@ -1,0 +1,32 @@
+id: aichi-717-goguynet-42361
+name: 覚王山秋祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 愛知県
+  city: 名古屋市千種区
+  ward: null
+venue:
+  name: 名古屋市千種区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+      - 2026-11-01
+      - 2026-10-23
+      - 2026-10-29
+    start_time: 18:00
+    end_time: 19:00
+    status: confirmed
+    source_url: https://nagoyameito-chikusa.goguynet.jp/2026/10/26/kakuozanakisai/
+    source_name: 号外NET 名古屋市名東区・千種区
+    source_type: media
+    checked_at: 2026-09-03

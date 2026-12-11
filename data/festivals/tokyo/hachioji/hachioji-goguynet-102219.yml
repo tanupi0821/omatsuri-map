@@ -1,0 +1,29 @@
+id: hachioji-goguynet-102219
+name: 第8回 秋川流域花火大会
+kind: 花火
+scale: 町内会
+area:
+  pref: 東京都
+  city: 八王子市
+  ward: null
+venue:
+  name: 後方には飲食ブースが並ぶ（第7回・2025年）画像はプレスリリースより
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-14
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://hachioji.goguynet.jp/2026/10/13/hanabi-2/
+    source_name: 号外NET 八王子市
+    source_type: media
+    checked_at: 2026-09-03

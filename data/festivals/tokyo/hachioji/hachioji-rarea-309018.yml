@@ -1,0 +1,31 @@
+id: hachioji-rarea-309018
+name: 第6回楽ぱく秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 八王子市
+  ward: null
+venue:
+  name: パーク壱番街通り
+  address: null
+  lat: null
+  lng: null
+organizer: パーク壱番街商店会
+stalls: yes
+tags: []
+description: null
+links:
+  - title: 号外NET 八王子市
+    url: https://hachioji.goguynet.jp/2026/10/18/raku-paku-akimatsuri/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: 11:00
+    end_time: 16:00
+    status: confirmed
+    source_url: https://rarea.events/event/309018
+    source_name: レアリア
+    source_type: media
+    checked_at: 2026-09-03

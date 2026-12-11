@@ -12,10 +12,12 @@ venue:
   lat: 35.711733
   lng: 139.789678
 organizer: null
-stalls: unknown
+stalls: yes
 tags: []
 description: null
-links: []
+links:
+  - title: 号外NET 台東区
+    url: https://taito.goguynet.jp/2026/08/15/higashi/
 occurrences:
   - year: 2026
     dates:

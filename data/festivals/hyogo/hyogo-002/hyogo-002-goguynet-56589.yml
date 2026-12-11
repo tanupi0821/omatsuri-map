@@ -1,0 +1,29 @@
+id: hyogo-002-goguynet-56589
+name: 加古川市花火大会
+kind: 花火
+scale: 町内会
+area:
+  pref: 兵庫県
+  city: 加古川市
+  ward: null
+venue:
+  name: 加古川市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-25
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://kakogawa.goguynet.jp/2026/10/15/kakogawahanabi2026/
+    source_name: 号外NET 加古川市・高砂市
+    source_type: media
+    checked_at: 2026-09-03

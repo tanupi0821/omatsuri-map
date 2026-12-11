@@ -1,0 +1,30 @@
+id: koto-goguynet-69292
+name: 第29回 清澄白河収穫祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 江東区
+  ward: null
+venue:
+  name: 同じく深川資料館通り
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-09-18
+      - 2026-11-03
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://koto.goguynet.jp/2026/09/18/kakashi_kiyosumi2026/
+    source_name: 号外NET 江東区
+    source_type: media
+    checked_at: 2026-09-03

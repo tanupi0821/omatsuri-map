@@ -1,0 +1,33 @@
+id: hokkaido-008-goguynet-57447
+name: 第57回おびひろ菊まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 北海道
+  city: 帯広市
+  ward: null
+venue:
+  name: 帯広市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: 帯広市ホームページ
+    url: https://www.city.obihiro.hokkaido.jp/tourism/matsuri/1005850.html
+  - title: 帯広観光コンベンション協会の公式サイト
+    url: https://obikan.jp/page-7621/page-7625/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-31
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://obihiro.goguynet.jp/2026/10/22/kikumatsuri_obihiro2026/
+    source_name: 号外NET 帯広市
+    source_type: media
+    checked_at: 2026-09-03

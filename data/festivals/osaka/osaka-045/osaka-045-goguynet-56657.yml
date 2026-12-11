@@ -1,0 +1,29 @@
+id: osaka-045-goguynet-56657
+name: ひろごんカラダいきいきフェスタ
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 大阪府
+  city: 茨木市
+  ward: null
+venue:
+  name: 茨木市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-07
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://ibaraki.goguynet.jp/2026/10/30/post-56657/
+    source_name: 号外NET 茨木市
+    source_type: media
+    checked_at: 2026-09-03

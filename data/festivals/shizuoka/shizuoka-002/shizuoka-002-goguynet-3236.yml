@@ -12,12 +12,14 @@ venue:
   lat: null
   lng: null
 organizer: null
-stalls: unknown
+stalls: yes
 tags: []
 description: null
 links:
   - title: 号外NET 伊東市・伊豆市・熱海市・伊豆の国市・函南町
     url: https://ito-izu-atami-izunokuni.goguynet.jp/2026/10/12/kaijotogyosanyare/
+  - title: 号外NET 伊東市・伊豆市・熱海市・伊豆の国市・函南町
+    url: https://ito-izu-atami-izunokuni.goguynet.jp/2026/10/13/sanyare/
 occurrences:
   - year: 2026
     dates:

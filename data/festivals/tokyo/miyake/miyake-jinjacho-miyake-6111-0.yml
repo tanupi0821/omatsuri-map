@@ -38,4 +38,22 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 日付は神社庁が公開している例祭日「2月17日／8月4~9日／11月23日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-02-17
+      - 2027-08-04
+      - 2027-08-05
+      - 2027-08-06
+      - 2027-08-07
+      - 2027-08-08
+      - 2027-08-09
+      - 2027-11-23
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: http://www.tokyo-jinjacho.or.jp/tosho/6111
+    source_name: 東京都神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は東京都神社庁が公開している例祭日「2月17日／8月4~9日／11月23日」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown

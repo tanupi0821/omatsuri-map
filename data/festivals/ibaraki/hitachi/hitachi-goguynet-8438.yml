@@ -1,0 +1,32 @@
+id: hitachi-goguynet-8438
+name: かみね公園秋まつり第2弾
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 茨城県
+  city: 日立市
+  ward: null
+venue:
+  name: 日立市内
+  address: 日立市宮田町5-2-22
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-24
+      - 2026-11-23
+      - 2026-10-25
+      - 2026-11-22
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://hitachi.goguynet.jp/2026/10/22/kamine-akimatsuri2/
+    source_name: 号外NET 日立市（県北）
+    source_type: media
+    checked_at: 2026-09-03

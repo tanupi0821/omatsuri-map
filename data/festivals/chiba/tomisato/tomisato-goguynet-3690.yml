@@ -1,0 +1,29 @@
+id: tomisato-goguynet-3690
+name: とみちゃん秋まつり
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 千葉県
+  city: 富里市
+  ward: null
+venue:
+  name: 富里市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-15
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://narita-tomisato.goguynet.jp/2026/11/10/tomichannatumaturi-2/
+    source_name: 号外NET 成田市・富里市・酒々井町
+    source_type: media
+    checked_at: 2026-09-03

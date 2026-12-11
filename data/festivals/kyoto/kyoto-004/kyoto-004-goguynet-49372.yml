@@ -1,0 +1,29 @@
+id: kyoto-004-goguynet-49372
+name: 熱気球フェスタ2026×山城盆梅笑
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 京都府
+  city: 城陽市
+  ward: null
+venue:
+  name: 城陽市内
+  address: 城陽市富野北角14-8
+  lat: null
+  lng: null
+organizer: null
+stalls: yes
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-15
+    start_time: 09:00
+    end_time: 15:00
+    status: confirmed
+    source_url: https://uji-joyo.goguynet.jp/2026/11/12/balloon-festa/
+    source_name: 号外NET 宇治市・城陽市
+    source_type: media
+    checked_at: 2026-09-03

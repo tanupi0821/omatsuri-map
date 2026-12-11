@@ -1,0 +1,29 @@
+id: nara-001-goguynet-58681
+name: 春日若宮おん祭
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 奈良県
+  city: 奈良市
+  ward: null
+venue:
+  name: 奈良国立博物館
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-12-17
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://nara.goguynet.jp/2026/11/24/post-58681/
+    source_name: 号外NET 奈良市
+    source_type: media
+    checked_at: 2026-09-03

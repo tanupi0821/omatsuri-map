@@ -1,0 +1,30 @@
+id: nakano-goguynet-42378
+name: 中野にぎわいフェスタ2026秋
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 東京都
+  city: 中野区
+  ward: null
+venue:
+  name: 中野区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-07
+      - 2026-11-08
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://nakano.goguynet.jp/2026/11/02/nigiwaifesta-2026autumn/
+    source_name: 号外NET 中野区
+    source_type: media
+    checked_at: 2026-09-03

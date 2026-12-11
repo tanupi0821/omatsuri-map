@@ -31,6 +31,17 @@ occurrences:
     source_type: official
     checked_at: 2026-08-02
     note: 日付は神社庁が公開している例祭日「9月19日」から導いたもので、神社が2026年の日程として発表したものではない
+  - year: 2027
+    dates:
+      - 2027-09-19
+    start_time: null
+    end_time: null
+    status: estimated
+    source_url: http://www.tokyo-jinjacho.or.jp/shinjuku/1131
+    source_name: 東京都神社庁
+    source_type: official
+    checked_at: 2026-12-11
+    note: 日付は東京都神社庁が公開している例祭日「9月19日」から導いたもので、2027年の日程として発表されたものではない
 stalls: unknown
 photos:
   - url: https://upload.wikimedia.org/wikipedia/commons/3/34/%E8%B5%A4%E5%9F%8E%E5%A4%A7%E6%B2%BC%E3%81%AE%E5%95%84%E6%9C%A8%E9%B3%A5%E6%A9%8B.jpg

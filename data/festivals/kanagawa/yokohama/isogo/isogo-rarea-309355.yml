@@ -1,0 +1,30 @@
+id: isogo-rarea-309355
+name: PIA フェスタ
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 神奈川県
+  city: 横浜市
+  ward: 磯子区
+venue:
+  name: 磯子区内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links: []
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-06
+      - 2026-11-07
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://rarea.events/event/309355
+    source_name: レアリア
+    source_type: media
+    checked_at: 2026-09-03

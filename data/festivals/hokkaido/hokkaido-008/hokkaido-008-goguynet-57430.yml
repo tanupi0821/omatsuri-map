@@ -1,0 +1,33 @@
+id: hokkaido-008-goguynet-57430
+name: 第31回 忠類どんとこいむら祭り
+kind: 夏祭り
+scale: 町内会
+area:
+  pref: 北海道
+  city: 帯広市
+  ward: null
+venue:
+  name: 特設会場
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: JA忠類公式Instagram
+    url: https://www.instagram.com/jachurui
+  - title: 幕別町公式サイト
+    url: https://www.town.makubetsu.lg.jp/kankosangyo/kankoevent/event/19006.html
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://obihiro.goguynet.jp/2026/10/15/makubetsu_kankou_event20261018/
+    source_name: 号外NET 帯広市
+    source_type: media
+    checked_at: 2026-09-03
