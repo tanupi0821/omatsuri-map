@@ -1,0 +1,33 @@
+id: aomori-902-towakomyu-48744
+name: 鶴の舞橋 春まつり 2026
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 鶴田町
+  ward: null
+venue:
+  name: 鶴田町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（鶴の舞橋 春まつり 2026）
+    url: https://towakomyu.com/events/tsurunomaihashi-haru-matsuri-2026/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-04-18
+      - 2026-05-06
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/tsurunomaihashi-haru-matsuri-2026/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11
+    note: 出典には 04/18〜05/06 の期間で告知されている。期間中ずっと催しがあるとは限らないため、初日と最終日だけを開催日として掲載している

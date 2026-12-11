@@ -1,0 +1,32 @@
+id: aomori-003-towakomyu-51048
+name: 十和田神社例大祭
+kind: 例大祭
+scale: 地区
+area:
+  pref: 青森県
+  city: 十和田市
+  ward: null
+venue:
+  name: 十和田市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（十和田神社例大祭）
+    url: https://towakomyu.com/events/towada-jinja-reitaisai/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-06-28
+      - 2026-06-29
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/towada-jinja-reitaisai/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

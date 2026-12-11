@@ -1,0 +1,31 @@
+id: aomori-917-towakomyu-24672
+name: 大間町ブルーマリンフェスティバル2026
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 大間町
+  ward: null
+venue:
+  name: 大間町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（大間町ブルーマリンフェスティバル2026）
+    url: https://towakomyu.com/events/oma-town-blue-marine-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-14
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/oma-town-blue-marine-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

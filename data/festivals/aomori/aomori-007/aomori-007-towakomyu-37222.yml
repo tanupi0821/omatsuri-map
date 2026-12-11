@@ -1,0 +1,31 @@
+id: aomori-007-towakomyu-37222
+name: NEO宵宮2026 in 高照神社
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 弘前市
+  ward: null
+venue:
+  name: 弘前市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（NEO宵宮2026 in 高照神社）
+    url: https://towakomyu.com/events/neo-yomiya-hirosaki/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-09-19
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/neo-yomiya-hirosaki/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

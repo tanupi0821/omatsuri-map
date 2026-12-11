@@ -1,0 +1,32 @@
+id: aomori-909-towakomyu-48359
+name: つがる市春まつり2026
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: つがる市
+  ward: null
+venue:
+  name: つがる市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（つがる市春まつり2026）
+    url: https://towakomyu.com/events/tsugaru-spring-festival-2026/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-04-18
+      - 2026-04-19
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/tsugaru-spring-festival-2026/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

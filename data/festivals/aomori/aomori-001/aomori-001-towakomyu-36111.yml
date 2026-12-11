@@ -1,0 +1,31 @@
+id: aomori-001-towakomyu-36111
+name: 第4回 青森市浪岡商工会青年部 納涼祭り
+kind: 納涼祭
+scale: 地区
+area:
+  pref: 青森県
+  city: 青森市
+  ward: null
+venue:
+  name: 青森市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（第4回 青森市浪岡商工会青年部 納涼祭り）
+    url: https://towakomyu.com/events/namioka-noryo-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-07-18
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/namioka-noryo-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

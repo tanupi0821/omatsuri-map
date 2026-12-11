@@ -1,0 +1,32 @@
+id: aomori-909-towakomyu-36289
+name: 第3回車力まつり
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: つがる市
+  ward: null
+venue:
+  name: つがる市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（第3回車力まつり）
+    url: https://towakomyu.com/events/syariki-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-07-25
+      - 2026-07-26
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/syariki-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

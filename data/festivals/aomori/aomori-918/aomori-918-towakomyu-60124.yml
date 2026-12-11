@@ -1,0 +1,31 @@
+id: aomori-918-towakomyu-60124
+name: 雪とろフェス2027
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 野辺地町
+  ward: null
+venue:
+  name: 野辺地町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（雪とろフェス2027）
+    url: https://towakomyu.com/events/yukitoro-fes-noheji-2027/
+occurrences:
+  - year: 2027
+    dates:
+      - 2027-02-07
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/yukitoro-fes-noheji-2027/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

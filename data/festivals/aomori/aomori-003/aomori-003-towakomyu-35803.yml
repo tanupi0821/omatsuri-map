@@ -1,0 +1,31 @@
+id: aomori-003-towakomyu-35803
+name: 稲生川灯ろう流し
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 十和田市
+  ward: null
+venue:
+  name: 十和田市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（稲生川灯ろう流し）
+    url: https://towakomyu.com/events/inaoigawa-torou-nagashi/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-16
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/inaoigawa-torou-nagashi/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

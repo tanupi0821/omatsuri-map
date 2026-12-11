@@ -1,0 +1,31 @@
+id: aomori-905-towakomyu-25773
+name: おいらせ秋祭り2026
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: おいらせ町
+  ward: null
+venue:
+  name: おいらせ町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（おいらせ秋祭り2026）
+    url: https://towakomyu.com/events/oirase-autumn-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-03
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/oirase-autumn-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

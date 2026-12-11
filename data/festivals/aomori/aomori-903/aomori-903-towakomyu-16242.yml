@@ -1,0 +1,31 @@
+id: aomori-903-towakomyu-16242
+name: 第57回 津軽花火大会
+kind: 花火
+scale: 地区
+area:
+  pref: 青森県
+  city: 藤崎町
+  ward: null
+venue:
+  name: 藤崎町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（第57回 津軽花火大会）
+    url: https://towakomyu.com/events/tsugaru-hanabi-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-20
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/tsugaru-hanabi-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

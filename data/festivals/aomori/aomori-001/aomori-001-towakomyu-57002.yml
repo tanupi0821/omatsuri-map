@@ -1,0 +1,31 @@
+id: aomori-001-towakomyu-57002
+name: ニコニコ通り商店会秋祭り
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 青森市
+  ward: null
+venue:
+  name: 青森市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（ニコニコ通り商店会秋祭り）
+    url: https://towakomyu.com/events/nikoniko-dori-autumn-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-11-03
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/nikoniko-dori-autumn-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

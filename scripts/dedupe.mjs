@@ -299,6 +299,28 @@ for (const [key, rawItems] of groups) {
         mine.status = oc.status;
         mine.note = [mine.note, `日付は${oc.source_name ?? '別の出典'}による`].filter(Boolean).join('／');
       }
+      /**
+       * **端 2 日だけの日付を、連続した会期で上書きする。**
+       *
+       * まとめサイトは複数日の祭りを初日と最終日だけで取り込むことがある
+       * （黒石よされが 8/14 と 8/18 の 2 日で入っていた。実際は 5 日間)。
+       * 残す方を会場名で選ぶので、日付の薄いほうが残ることがある。
+       *
+       * 条件は厳しくする。消す方が**残す方の 2 日をちょうど両端とする、
+       * 1 日刻みで途切れない並び**を持っているときだけ。
+       * そうでない組は「飛び飛びの複数回」（第 3・第 4 土曜など）かもしれず、
+       * 間を埋めると**開催していない日を出す**ことになる。
+       */
+      if (mine.dates?.length === 2 && (oc.dates?.length ?? 0) > 2) {
+        const run = [...oc.dates].sort();
+        const gapless = run.every((d, i) => i === 0
+          || new Date(`${d}T00:00:00Z`) - new Date(`${run[i - 1]}T00:00:00Z`) === 864e5);
+        if (gapless && run[0] === mine.dates[0] && run.at(-1) === mine.dates[1]) {
+          mine.dates = run;
+          mine.note = [mine.note, `会期は${oc.source_name ?? '別の出典'}による`]
+            .filter(Boolean).join('／');
+        }
+      }
       // 時刻も同じ。片方にしか無いことが多い
       if (!mine.start_time && oc.start_time) {
         mine.start_time = oc.start_time;

@@ -1,0 +1,31 @@
+id: aomori-915-towakomyu-53658
+name: 商工会青年部夏まつり Bon Fes
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 田子町
+  ward: null
+venue:
+  name: 田子町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（商工会青年部夏まつり Bon Fes）
+    url: https://towakomyu.com/events/bon-fes-takko/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-16
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/bon-fes-takko/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

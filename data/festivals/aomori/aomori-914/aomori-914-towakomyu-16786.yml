@@ -1,0 +1,31 @@
+id: aomori-914-towakomyu-16786
+name: たのしむべ！盆おどりと大花火～ろっかしょレイクサイドサマーJAM～
+kind: 盆踊り
+scale: 地区
+area:
+  pref: 青森県
+  city: 六ヶ所村
+  ward: null
+venue:
+  name: 六ヶ所村内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（たのしむべ！盆おどりと大花火～ろっかしょレイクサイドサマーJAM～）
+    url: https://towakomyu.com/events/tanoshimube-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-22
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/tanoshimube-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

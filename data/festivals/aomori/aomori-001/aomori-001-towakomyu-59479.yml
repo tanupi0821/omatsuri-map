@@ -1,0 +1,31 @@
+id: aomori-001-towakomyu-59479
+name: ザ・もつけ祭り＆冬花火
+kind: 花火
+scale: 地区
+area:
+  pref: 青森県
+  city: 青森市
+  ward: null
+venue:
+  name: 青森市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（ザ・もつけ祭り＆冬花火）
+    url: https://towakomyu.com/events/aomori-motsuke-festival-winter-fireworks/
+occurrences:
+  - year: 2027
+    dates:
+      - 2027-02-06
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/aomori-motsuke-festival-winter-fireworks/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

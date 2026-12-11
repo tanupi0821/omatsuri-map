@@ -1,0 +1,33 @@
+id: aomori-006-towakomyu-49547
+name: 内丸法霊山まつり
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 八戸市
+  ward: null
+venue:
+  name: 八戸市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（内丸法霊山まつり）
+    url: https://towakomyu.com/events/uchimaru-horyosan-matsuri2026/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-05-08
+      - 2026-05-09
+      - 2026-05-10
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/uchimaru-horyosan-matsuri2026/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

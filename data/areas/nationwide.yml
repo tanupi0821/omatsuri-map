@@ -1,3 +1,6 @@
+# 全国のエリア定義。scripts/import/*-nationwide.mjs が生成する。
+# 関東など手で整えた都県は含めない（そちらの定義を使う）。
+# slug は読めるローマ字ではなく県ごとの連番。当て字を機械生成して間違えるよりはよい。
 pref: 愛知県
 cities:
   - name: 東海市
@@ -325,6 +328,40 @@ cities:
     slug: aomori-011
   - name: 階上町
     slug: aomori-013
+  - name: 鶴田町
+    slug: aomori-902
+  - name: 藤崎町
+    slug: aomori-903
+  - name: 今別町
+    slug: aomori-904
+  - name: おいらせ町
+    slug: aomori-905
+  - name: 平川市
+    slug: aomori-906
+  - name: 東北町
+    slug: aomori-907
+  - name: 三戸町
+    slug: aomori-908
+  - name: つがる市
+    slug: aomori-909
+  - name: 六戸町
+    slug: aomori-910
+  - name: 七戸町
+    slug: aomori-911
+  - name: 三沢市
+    slug: aomori-912
+  - name: 五戸町
+    slug: aomori-913
+  - name: 六ヶ所村
+    slug: aomori-914
+  - name: 田子町
+    slug: aomori-915
+  - name: 平内町
+    slug: aomori-916
+  - name: 大間町
+    slug: aomori-917
+  - name: 野辺地町
+    slug: aomori-918
 ---
 pref: 愛媛県
 cities:

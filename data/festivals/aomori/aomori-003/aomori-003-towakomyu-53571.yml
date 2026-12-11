@@ -1,0 +1,31 @@
+id: aomori-003-towakomyu-53571
+name: 五感で楽しむ 十和田のお囃子
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 十和田市
+  ward: null
+venue:
+  name: 十和田市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（五感で楽しむ 十和田のお囃子）
+    url: https://towakomyu.com/events/towada-ohayashi-2026/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-16
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/towada-ohayashi-2026/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

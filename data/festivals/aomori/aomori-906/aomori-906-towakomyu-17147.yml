@@ -1,0 +1,33 @@
+id: aomori-906-towakomyu-17147
+name: 猿賀神社 十五夜大祭
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 平川市
+  ward: null
+venue:
+  name: 平川市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（猿賀神社 十五夜大祭）
+    url: https://towakomyu.com/events/saruga-shrine-jugoya-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-09-24
+      - 2026-09-25
+      - 2026-09-26
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/saruga-shrine-jugoya-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

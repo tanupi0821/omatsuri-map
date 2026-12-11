@@ -1,0 +1,32 @@
+id: aomori-001-towakomyu-59584
+name: 青森冬まつり2027
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 青森市
+  ward: null
+venue:
+  name: 青森市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（青森冬まつり2027）
+    url: https://towakomyu.com/events/aomori-winter-festival/
+occurrences:
+  - year: 2027
+    dates:
+      - 2027-02-06
+      - 2027-02-07
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/aomori-winter-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

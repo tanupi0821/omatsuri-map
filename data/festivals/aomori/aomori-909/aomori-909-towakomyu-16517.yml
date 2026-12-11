@@ -1,0 +1,35 @@
+id: aomori-909-towakomyu-16517
+name: つがる市馬市まつり
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: つがる市
+  ward: null
+venue:
+  name: つがる市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（つがる市馬市まつり）
+    url: https://towakomyu.com/events/tsugaru-city-umaichi-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-26
+      - 2026-08-27
+      - 2026-08-28
+      - 2026-08-29
+      - 2026-08-30
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/tsugaru-city-umaichi-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

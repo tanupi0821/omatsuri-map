@@ -1,0 +1,31 @@
+id: aomori-013-towakomyu-55226
+name: マリンフェスタ花火大会
+kind: 花火
+scale: 地区
+area:
+  pref: 青森県
+  city: 階上町
+  ward: null
+venue:
+  name: 階上町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（マリンフェスタ花火大会）
+    url: https://towakomyu.com/events/marine-festa-fireworks-hashikami/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-09-26
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/marine-festa-fireworks-hashikami/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

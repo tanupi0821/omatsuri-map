@@ -1,0 +1,31 @@
+id: aomori-010-towakomyu-50080
+name: 第54回 奥津軽 虫と火まつり
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 五所川原市
+  ward: null
+venue:
+  name: 五所川原市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（第54回 奥津軽 虫と火まつり）
+    url: https://towakomyu.com/events/okutsugaru-mushi-to-hi-matsuri-2026/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-06-20
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/okutsugaru-mushi-to-hi-matsuri-2026/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

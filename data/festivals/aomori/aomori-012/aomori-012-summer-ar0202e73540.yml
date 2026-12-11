@@ -18,10 +18,15 @@ description: null
 links:
   - title: 公式サイト
     url: https://kuroishi.or.jp/event/summer/kuroishiyosare
+  - title: とわこみゅ
+    url: https://towakomyu.com/events/kuroishi-yosare/
 occurrences:
   - year: 2026
     dates:
       - 2026-08-14
+      - 2026-08-15
+      - 2026-08-16
+      - 2026-08-17
       - 2026-08-18
     start_time: null
     end_time: null
@@ -30,5 +35,5 @@ occurrences:
     source_name: 夏休みおでかけガイド2026（ウォーカープラス）
     source_type: aggregator
     checked_at: 2026-08-05
-    note: 掲載の2日付は期間の初日と最終日
+    note: 掲載の2日付は期間の初日と最終日／会期はとわこみゅによる
 station: 弘南電鉄黒石駅から徒歩12分

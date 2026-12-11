@@ -1,0 +1,32 @@
+id: aomori-006-towakomyu-24254
+name: 第25回 さめ浜まつり
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 八戸市
+  ward: null
+venue:
+  name: 八戸市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（第25回 さめ浜まつり）
+    url: https://towakomyu.com/events/same-hama-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-07-25
+      - 2026-07-26
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/same-hama-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

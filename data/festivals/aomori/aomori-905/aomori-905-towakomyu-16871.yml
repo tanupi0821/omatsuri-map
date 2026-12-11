@@ -1,0 +1,33 @@
+id: aomori-905-towakomyu-16871
+name: おいらせ下田まつり
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: おいらせ町
+  ward: null
+venue:
+  name: おいらせ町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（おいらせ下田まつり）
+    url: https://towakomyu.com/events/oirase-shimoda-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-09-25
+      - 2026-09-26
+      - 2026-09-27
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/oirase-shimoda-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

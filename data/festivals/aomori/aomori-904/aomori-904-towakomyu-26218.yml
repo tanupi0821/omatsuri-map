@@ -1,0 +1,31 @@
+id: aomori-904-towakomyu-26218
+name: いまべつ秋まつり2026
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 今別町
+  ward: null
+venue:
+  name: 今別町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（いまべつ秋まつり2026）
+    url: https://towakomyu.com/events/imabetsu-autumn-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-10-18
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/imabetsu-autumn-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

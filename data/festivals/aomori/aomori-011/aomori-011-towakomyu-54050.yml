@@ -1,0 +1,32 @@
+id: aomori-011-towakomyu-54050
+name: 区民祭例大祭2026
+kind: 例大祭
+scale: 地区
+area:
+  pref: 青森県
+  city: 南部町
+  ward: null
+venue:
+  name: 南部町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（区民祭例大祭2026）
+    url: https://towakomyu.com/events/kumin-sai-reitaisai-nanbu/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-29
+      - 2026-08-30
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/kumin-sai-reitaisai-nanbu/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

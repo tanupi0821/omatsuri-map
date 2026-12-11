@@ -1,0 +1,31 @@
+id: aomori-003-towakomyu-51288
+name: 第2回 ザ・盆おどり
+kind: 盆踊り
+scale: 地区
+area:
+  pref: 青森県
+  city: 十和田市
+  ward: null
+venue:
+  name: 十和田市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（第2回 ザ・盆おどり）
+    url: https://towakomyu.com/events/the-2nd-bon-odori-2026-towada/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-08-15
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/the-2nd-bon-odori-2026-towada/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

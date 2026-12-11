@@ -1,0 +1,31 @@
+id: aomori-003-towakomyu-54167
+name: 十和田囃子競演会
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 十和田市
+  ward: null
+venue:
+  name: 十和田市内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（十和田囃子競演会）
+    url: https://towakomyu.com/events/towada-bayashi-kyouenkai/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-09-05
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/towada-bayashi-kyouenkai/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11

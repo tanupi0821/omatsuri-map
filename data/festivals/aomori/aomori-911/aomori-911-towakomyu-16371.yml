@@ -1,0 +1,33 @@
+id: aomori-911-towakomyu-16371
+name: しちのへ秋まつり2026
+kind: 夏祭り
+scale: 地区
+area:
+  pref: 青森県
+  city: 七戸町
+  ward: null
+venue:
+  name: 七戸町内
+  address: null
+  lat: null
+  lng: null
+organizer: null
+stalls: unknown
+tags: []
+description: null
+links:
+  - title: とわこみゅ（しちのへ秋まつり2026）
+    url: https://towakomyu.com/events/sichinohe-autumn-festival/
+occurrences:
+  - year: 2026
+    dates:
+      - 2026-09-04
+      - 2026-09-05
+      - 2026-09-06
+    start_time: null
+    end_time: null
+    status: confirmed
+    source_url: https://towakomyu.com/events/sichinohe-autumn-festival/
+    source_name: とわこみゅ
+    source_type: media
+    checked_at: 2026-12-11
