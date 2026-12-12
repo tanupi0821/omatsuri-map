@@ -1,5 +1,5 @@
 id: shizuoka-021-gotouti-numa2-r20261207
-name: 延期になった花火大会
+name: シン門池まつり
 kind: 花火
 scale: 地区
 area:
@@ -22,8 +22,9 @@ occurrences:
       - 2026-12-13
     start_time: null
     end_time: null
-    status: confirmed
+    status: postponed
     source_url: https://www.numa2.jp/archives/kadoikeHANABIenki-20261207
     source_name: 沼津つーしん
     source_type: media
-    checked_at: 2026-09-03
+    checked_at: 2026-12-12
+    note: 祭り自体は11月28日に開催されたが、天候不良で花火「水鏡幻想」だけが打ち上がらず12月13日18時へ延期。実行委員会が12月12日18時に開催可否を判断すると告知しているため、この日程は確定ではない

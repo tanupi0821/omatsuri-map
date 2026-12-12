@@ -1,5 +1,5 @@
 id: taito-tokyofesta-29996
-name: 【開催中止】第4回奥浅草盆踊り
+name: 第4回 奥浅草盆踊り
 kind: 盆踊り
 scale: 地区
 area:
@@ -22,8 +22,9 @@ occurrences:
       - 2026-06-27
     start_time: null
     end_time: null
-    status: confirmed
+    status: cancelled
     source_url: https://tokyofesta.com/23ku/29996/
     source_name: 東京フェスタ
     source_type: media
-    checked_at: 2026-08-05
+    checked_at: 2026-12-12
+    note: 開催当日に実行委員会が中止を告知した（X @Okuasakusa_bon）。延期の予定は発表されていない
