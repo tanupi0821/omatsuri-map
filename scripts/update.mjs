@@ -23,6 +23,7 @@ import {
 } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './import/_lib.mjs';
+import { runsToday, paceOf } from './lib/update-schedule.mjs';
 
 /**
  * **二重に走らせない。**
@@ -62,8 +63,27 @@ process.on('exit', unlock);
 for (const sig of ['SIGINT', 'SIGTERM']) process.on(sig, () => { unlock(); process.exit(130); });
 
 const COMMIT = process.argv.includes('--commit');
-const DEEP = process.argv.includes('--deep');
 const SKIP_CRAWL = process.argv.includes('--skip-crawl');
+const SCHEDULED = process.argv.includes('--scheduled');
+
+/**
+ * 月ごとの頻度は `lib/update-schedule.mjs` に置いてある。
+ * `--scheduled` のときだけ従う。手で回すときは常に実行する。
+ * タスクスケジューラは毎日叩くだけで、やるかどうかはこちらで決めるので、
+ * 頻度を変えるのにタスクを作り直さなくて済む。
+ */
+const now = new Date();
+if (SCHEDULED && !runsToday(now)) {
+  console.log(`${now.toISOString().slice(0, 10)} は更新日ではない（${now.getMonth() + 1}月は ${paceOf(now.getMonth() + 1)}）`);
+  process.exit(0);
+}
+
+/**
+ * 花火と夏祭りの全国 DB は 47 都道府県を取り直すので重い。月の 1 回目だけ。
+ * ウォーカープラスが翌年の花火大会を載せはじめるのが春なので、
+ * 月 1 回は見に行かないと取りこぼす。
+ */
+const DEEP = process.argv.includes('--deep') || (SCHEDULED && now.getDate() <= 7);
 
 const LOG_DIR = join(ROOT, 'data', 'update-log');
 mkdirSync(LOG_DIR, { recursive: true });

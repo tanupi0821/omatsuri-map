@@ -17,11 +17,11 @@ New-Item -ItemType Directory -Force -Path $log | Out-Null
 $out = Join-Path $log ("run-" + (Get-Date -Format 'yyyy-MM-dd-HHmm') + '.txt')
 
 # 月初の実行だけ全国 DB も取り直す
-$deep = if ((Get-Date).Day -le 7) { '--deep' } else { '' }
+$deep = ''  # --deep は update.mjs が月初に自動で付ける
 
 "=== $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 開始 $deep ===" | Out-File -FilePath $out -Encoding utf8
 
-$args = @('scripts/update.mjs', '--commit')
+$args = @('scripts/update.mjs', '--commit', '--scheduled')
 if ($deep) { $args += $deep }
 
 & node $args *>&1 | Tee-Object -FilePath $out -Append
