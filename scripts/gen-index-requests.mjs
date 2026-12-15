@@ -65,7 +65,14 @@ const rows = [
   { url: `${SITE}/`, why: 'トップ' },
   { url: `${SITE}/when/`, why: '開催月から探す（新設。まだクロールされていない）' },
   ...monthsAhead.map((m) => ({ url: `${SITE}/when/${m}/`, why: `${m.slice(0,4)}年${Number(m.slice(5))}月のページ（新設）` })),
-  ...guides.map((g) => ({ url: `${SITE}/guides/${g}`, why: g ? '読み物（独自の集計記事）' : '読み物の入口' })),
+  /**
+   * **末尾のスラッシュを必ず付ける。**
+   * `build.format: 'directory'` なので正しい URL は `/guides/◯◯/`。
+   * スラッシュ無しで申請すると Google は転送元を取りに行き、
+   * 2026-10-15 に申請した読み物 4 本が「リダイレクト エラー」になって
+   * **2 か月インデックスに入らなかった**（AdSense に出す独自記事がこれ）。
+   */
+  ...guides.map((g) => ({ url: `${SITE}/guides/${g}${g ? '/' : ''}`, why: g ? '読み物（独自の集計記事）' : '読み物の入口' })),
   ...prefs.map(([p, n]) => ({ url: `${SITE}/a/${p}/`, why: `県のページ（これから ${n} 件開催）` })),
   ...up.slice(0, 60).map((x) => ({
     url: `${SITE}/f/${x.f.id}/`,

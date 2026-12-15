@@ -12,7 +12,9 @@ import { parse } from 'yaml';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FEST_DIR = join(ROOT, 'data', 'festivals');
 
-const KINDS = ['盆踊り', '夏祭り', '納涼祭', '例大祭', '秋祭り', '春祭り', '区民祭', '市民祭', 'こどもまつり', '商店街', '花火', '縁日', '神事'];
+// 「冬祭り」と「祭り」は、夏に開かれない祭りを一律「夏祭り」にしていたのを
+// 直したときに増えた。雪まつりやえんぶり、年末年始の行事がここに入る
+const KINDS = ['盆踊り', '夏祭り', '納涼祭', '例大祭', '秋祭り', '春祭り', '冬祭り', '祭り', '区民祭', '市民祭', 'こどもまつり', '商店街', '花火', '縁日', '神事'];
 const SCALES = ['町内会', '地区', '区', '市'];
 const STATUSES = ['confirmed', 'estimated', 'unconfirmed', 'cancelled', 'postponed'];
 // 出典の格。official（神社・主催者の公式発表）がいちばん強い

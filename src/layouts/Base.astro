@@ -3,7 +3,12 @@ import { CONTACT, SITE_NAME, TAGLINE, ADS } from '../lib/site.js';
 
 const { title, description, jsonld, image } = Astro.props;
 const site = SITE_NAME;
-const full = title ? `${title}｜${site}` : `${site} — 全国、町内会の盆踊りまで全部のせ`;
+/**
+ * **季節に寄せた言い回しにしない。** 以前は「全国、町内会の盆踊りまで全部のせ」で、
+ * 冬に開いても夏の祭りの site に見えた。中身は例大祭が 67%（9,348 件）で
+ * 一年中あるのに、看板が夏祭り・盆踊りだけを名乗っていた。
+ */
+const full = title ? `${title}｜${site}` : `${site} — 全国の祭り、町内会の盆踊りまで`;
 
 // SNS に貼られたときの見え方。写真のある祭りはその写真を使い、
 // 無ければ既定の画像にする（無地のカードよりは目に留まる）

@@ -17,12 +17,40 @@ export const NOT_FESTIVAL = /コンサート|ワークショップ|セール|オ
 
 const GENERIC_NAME = /^(夏祭り|夏まつり|春祭り|秋祭り|縁日|盆踊り|まつり|祭り|花火大会|納涼祭|夜市|サマーフェスタ)$/;
 
-export const KIND = (n) => {
+/**
+ * 祭りの種別。**当てはまらないものを「夏祭り」にしてはいけない。**
+ *
+ * 以前は最後が無条件に `'夏祭り'` だったため、「けやき秋祭り」（10月）も
+ * 「ハロウィンフェスタ」（10月）も「知立まつり」（5月）も夏祭りになっていた。
+ * 650 件（全体の 4.7%）が、夏に開かれないのに夏祭りと書かれていた。
+ * ページの説明文にも構造化データにも出るので、事実としても検索としても誤り。
+ *
+ * @param {string} n 祭りの名前
+ * @param {string[]} dates 開催日（`2026-10-18` の形）。名前で決まらないとき月で決める
+ */
+export const KIND = (n, dates = []) => {
   if (/盆踊り|盆おどり|音頭/.test(n)) return '盆踊り';
   if (/納涼/.test(n)) return '納涼祭';
   if (/花火/.test(n)) return '花火';
   if (/例大祭|例祭|祭礼/.test(n)) return '例大祭';
-  return '夏祭り';
+  // 名前に季節が書いてあるならそれに従う
+  if (/夏祭|夏まつり|夏フェス/.test(n)) return '夏祭り';
+  if (/秋祭|秋まつり/.test(n)) return '秋祭り';
+  if (/春祭|春まつり/.test(n)) return '春祭り';
+  if (/冬祭|冬まつり|雪まつり/.test(n)) return '冬祭り';
+  if (/縁日|夜市|夜店/.test(n)) return '縁日';
+  /**
+   * 名前で決まらないものは**開催月で決める**。
+   * 月も分からないときだけ「祭り」。**推測で夏にしない。**
+   */
+  const months = [...new Set(dates.map((d) => Number(String(d).slice(5, 7))).filter(Boolean))];
+  if (!months.length) return '祭り';
+  const has = (a, b) => months.some((m) => m >= a && m <= b);
+  if (has(7, 8)) return '夏祭り';
+  if (has(9, 11)) return '秋祭り';
+  if (has(3, 5)) return '春祭り';
+  if (has(12, 12) || months.some((m) => m <= 2)) return '冬祭り';
+  return '祭り';
 };
 
 /** 屋台が出ると書いてあるか。キッチンカーも屋台のうち */
